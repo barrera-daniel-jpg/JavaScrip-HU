@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Notas</title>
+</head>
+<body>
+
+  <main class="app">
+    <h1>Mis notas</h1>
+    <p>Escribe una nota y presiona Agregar.</p>
+
+    <div class="fila">
+      <input type="text" id="inputNota" placeholder="Nueva nota…" autocomplete="off" />
+      <button id="btnAgregar">Agregar</button>
+    </div>
+
+    <p id="mensajeError"></p>
+
+    <ul id="listaNotas"></ul>
+    <div id="estadoVacio">Aún no hay notas.</div>
+  </main>
+
+  <script src="notas.js" defer></script>
+</body>
+</html>
